@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presentations · Ayesha Dissanayaka</title>
+<meta name="description" content="Talks and slide decks by Ayesha Dissanayaka.">
+<style>
+@font-face{font-family:"Sora";src:url(assets/fonts/sora-latin.woff2) format("woff2");font-weight:300 700;font-display:swap}
+:root{--ink:#050A1C;--navy:#0B1633;--navy2:#25304F;--blue:#1F4FFF;--blue2:#3D8BFF;--orange:#FF4600;--g2:#8A93A6;--g3:#AEB6C6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--ink)}
+body{font-family:"Sora",system-ui,sans-serif;color:#fff;background:var(--ink);min-height:100vh;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1040px;margin:0 auto;padding:72px 24px 64px}
+.dash{width:42px;height:4px;background:var(--orange);margin-bottom:20px}
+h1{font-size:clamp(32px,5vw,48px);font-weight:500;letter-spacing:-.01em;line-height:1.15}
+.lead{color:var(--g2);font-size:18px;margin-top:12px}
+.talks{display:grid;gap:24px;margin-top:48px}
+.talk{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center;background:var(--navy);border:1px solid var(--navy2);border-radius:18px;padding:20px;text-decoration:none;color:inherit;transition:border-color .2s,transform .2s}
+.talk:hover,.talk:focus-visible{border-color:var(--blue2);transform:translateY(-2px);outline:none}
+.talk img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;display:block;background:var(--ink)}
+.meta{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--blue2)}
+.talk h2{font-size:24px;font-weight:500;line-height:1.3;margin:10px 0 10px}
+.talk p{color:var(--g3);font-size:15px;line-height:1.55}
+.go{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-size:15px;font-weight:500;color:#fff;background:var(--blue);padding:10px 16px;border-radius:10px}
+.keys{margin-top:12px;font-size:13px;color:var(--g2)}
+footer{margin-top:56px;color:var(--g2);font-size:13px}
+.talk>div{min-width:0}
+.talk h2,.talk p,.lead{overflow-wrap:anywhere}
+@media (max-width:720px){.wrap{padding:48px 16px}.talk{grid-template-columns:1fr;gap:18px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="dash"></div>
+  <h1>Presentations</h1>
+  <p class="lead">Talks and slide decks by Ayesha Dissanayaka.</p>
+
+  <section class="talks">
+    <!-- Newest first. Copy this block for each new talk. -->
+    <a class="talk" href="2026-12-10-agents-in-production/">
+      <img src="2026-12-10-agents-in-production/cover.jpg" alt="Title slide: What It Really Takes to Build and Run AI Agents in Production" loading="lazy">
+      <div>
+        <div class="meta">Keynote · 10 Dec 2026 · Colombo</div>
+        <h2>What It Really Takes to Build and Run AI Agents in Production</h2>
+        <p>ThunderID Agentic AI Community Day. Agent identity, delegation, policy and guardrails, and observability, for the agents you run and the services you open up to them.</p>
+        <span class="go">View slides →</span>
+        <div class="keys">→ / Space to advance · N for speaker notes · F for full screen</div>
+      </div>
+    </a>
+  </section>
+
+  <footer>Slides run in the browser. No install needed.</footer>
+</main>
+</body>
+</html>
